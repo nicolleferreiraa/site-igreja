@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quadrangular São Jorge</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <div class="logo">Quadrangular São Jorge</div>
+
+        <nav class="navbar">
+            <div class="menu-icon" id="menu-icon">&#9776;</div>
+
+            <div class="menu" id="menu">
+                <a href="#inicio">INÍCIO</a>
+                <a href="#sobre">SOBRE</a>
+                <a href="#onde">ONDE</a>
+                <a href="#cultos">CULTOS</a>
+                <a href="#online">ONLINE</a>
+                <a href="contato.html" target="_blank">CONTATO</a>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        const menuIcon = document.getElementById("menu-icon");
+        const menu = document.getElementById("menu");
+        menuIcon.addEventListener("click", () => menu.classList.toggle("show"));
+    </script>
+
+    <section id="inicio" class="hero">
+        <img src="banner.png" class="hero-img" alt="Banner Igreja">
+        <div class="hero-text">
+            <h1>Bem-vindo à<br>Quadrangular São Jorge</h1>
+            <p>Um novo tempo, para você!</p>
+            <a href="#sobre" class="btn">Conheça mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="content">
+            <div class="text-block">
+                <h2>Sobre a Igreja</h2>
+                <p>
+                    Um lugar onde todos são bem-vindos. Nossa missão é levar o amor de Jesus e criar uma comunidade onde cada pessoa encontra propósito, esperança e direção para a vida.
+                </p>
+            </div>
+
+            <img src="sobre.png" alt="Sobre a Igreja" class="image-block">
+        </div>
+    </section>
+
+    <section id="onde" class="section bg-light">
+        <h2 class="center">Onde Estamos</h2>
+
+        <div class="content reverse">
+            <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18..."></iframe>
+
+            <div class="text-block">
+                <h3>Endereço</h3>
+                <p>Av. Dona Nega, 195 – São Jorge, Betim/MG</p>
+                <a href="https://maps.app.goo.gl/qaPyEHCLdSzkThFD9" target="_blank" class="btn">Abrir no Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="cultos" class="section">
+        <h2 class="center">Nossos Cultos</h2>
+
+        <div class="content">
+            <div class="text-block">
+                <h3>Culto de Celebração</h3>
+                <p>Domingos – 08h00 e 18h00</p><br>
+
+                <h3>Culto Profético</h3>
+                <p>Quartas – 19h30</p><br>
+
+                <h3>Sala de Oração</h3>
+                <p>Sextas – 20h00</p><br> 
+            </div>
+
+            <img src="cultos.png" alt="Cultos" class="image-block">
+        </div>
+    </section>
+
+    <section id="online" class="online">
+        <h2>Assista nossos cultos online</h2>
+        <p>Siga nossas redes e acompanhe tudo ao vivo!</p>
+
+        <div class="icons">
+            <a href="https://youtube.com/@quadrangularsaojorge?si=qOHr90ki2aBPD3sz" target="_blank"><img src="ytb.png" alt="YouTube"></a>
+            <a href = "https://www.instagram.com/quadrangular.sj/?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D#" target="_blank"><img src="insta.png" alt="Instagram"></a>
+            <a href="https://www.facebook.com/IEQSaoJorgeconectada" target="_blank"><img src="facebook.png" alt="Facebook"></a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Quadrangular São Jorge — Todos os direitos reservados.
+    </footer>
+
+</body>
+</html>
